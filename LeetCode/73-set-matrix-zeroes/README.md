@@ -44,4 +44,4 @@ Output: [[0,0,0,0],[0,4,5,0],[0,3,1,0]]
 - Language: cpp
 - Runtime: 0 ms
 - Memory: 20.9 MB
-- Submission ID: 2206041889
+- Submission ID: 2206042939
