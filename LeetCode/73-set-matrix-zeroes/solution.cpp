@@ -38,7 +38,7 @@ public:
             }
         }
 
-        for(int i=1; i<n; i++){
+        for(int i=0; i<n; i++){
             if(col0==0){
                 matrix[i][0]=0;
             }
