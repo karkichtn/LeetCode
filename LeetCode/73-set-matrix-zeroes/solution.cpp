@@ -32,15 +32,15 @@ public:
 
             }
         }
-        for(int i=1; i<n; i++){
+        for(int j=1; j<m; j++){
             if(matrix[0][0]==0){
-                matrix[i][0]=0;
+                matrix[0][j]=0;
             }
         }
 
-        for(int j=1; j<m; j++){
+        for(int i=1; i<n; i++){
             if(col0==0){
-                matrix[0][j]=0;
+                matrix[i][0]=0;
             }
         }
     }
