@@ -13,27 +13,31 @@ public:
         while(top<=bottom && left<= right){
             //left to right
             for(int i = left; i<=right; i++){
-                ans.push_back(matrix[top][left]);
+                ans.push_back(matrix[top][i]);
             }
             top++;
 
             //top to bottom
             for(int i=top; i<=bottom; i++){
-                ans.push_back(matrix[top][right]);
+                ans.push_back(matrix[i][right]);
             }
             right--;
 
             //left to right
-            for(int i=right; i>=left; i--){
-                ans.push_back(matrix[bottom][right]);
+            if(top<=bottom){
+                for(int i=right; i>=left; i--){
+                    ans.push_back(matrix[bottom][i]);
+                }
+                bottom--;
             }
-            bottom--;
 
             //botoom to top
-            for(int i=bottom; i>=top; i--){
-                ans.push_back(matrix[bottom][left]);
+            if(left<=right){
+                for(int i=bottom; i>=top; i--){
+                    ans.push_back(matrix[i][left]);
+                }
+                left++;
             }
-            left++;
         }
         return ans;       
     }
