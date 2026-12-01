@@ -23,21 +23,21 @@ public:
             }
             right--;
 
-            //left to right
-            // if(top<=bottom){
+            //right to left 
+            if(top<=bottom){
                 for(int i=right; i>=left; i--){
                     ans.push_back(matrix[bottom][i]);
                 }
                 bottom--;
-            // }
+            }
 
             //botoom to top
-            // if(left<=right){
+            if(left<=right){
                 for(int i=bottom; i>=top; i--){
                     ans.push_back(matrix[i][left]);
                 }
                 left++;
-            // }
+            }
         }
         return ans;       
     }

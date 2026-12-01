@@ -35,5 +35,5 @@ Output: [1,2,3,4,8,12,11,10,9,5,6,7]
 
 - Language: cpp
 - Runtime: 0 ms
-- Memory: 8.3 MB
-- Submission ID: runcode_1796129833.5886195_Y19kGfvZrX
+- Memory: 9.3 MB
+- Submission ID: 2207390387
