@@ -3,11 +3,12 @@ public:
     vector<int>generateRow(int row){
         int ans = 1;
         vector<int> ansRow;
-        ansRow.push_back(1);
+        // ansRow.push_back(1);
         for(int col = 1; col<row; col++){
+            ansRow.push_back(ans);
             ans = ans * (row-col);
             ans = ans / col;
-            ansRow.push_back(ans);
+            // ansRow.push_back(ans);
         }
         return ansRow;
     }

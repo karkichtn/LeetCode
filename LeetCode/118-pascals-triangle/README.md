@@ -35,6 +35,6 @@ Output: [[1]]
 ## Submission
 
 - Language: cpp
-- Runtime: 0 ms
-- Memory: 8 MB
-- Submission ID: runcode_1796518547.033201_yHA41Kdmy2
+- Runtime: Not reported
+- Memory: Not reported
+- Submission ID: accepted-1796518616853
