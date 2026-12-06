@@ -4,7 +4,7 @@ public:
        vector<int> ls;
        int n=nums.size();
        for(int i = 0; i < n; i++) {
-            if(ls.size() == 0 || ls[0] != nums[i]) {
+            if(find(ls.begin(),ls.end(),nums[i])==ls.end()) {
                 int cnt = 0;
                 for(int j = 0; j < n; j++) {
                     if(nums[j] == nums[i]) {
