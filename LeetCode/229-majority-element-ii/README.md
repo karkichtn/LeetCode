@@ -39,6 +39,6 @@ Output: [1,2]
 ## Submission
 
 - Language: cpp
-- Runtime: 2166 ms
-- Memory: 23.8 MB
-- Submission ID: 2210840793
+- Runtime: 0 ms
+- Memory: 8.2 MB
+- Submission ID: runcode_1796569257.8825197_8V9pTWXpwM
