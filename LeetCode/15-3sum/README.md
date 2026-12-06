@@ -48,5 +48,5 @@ Explanation: The only possible triplet sums up to 0.
 
 - Language: cpp
 - Runtime: 0 ms
-- Memory: 8.4 MB
-- Submission ID: runcode_1796590846.6793334_IXM9IOb9ZA
+- Memory: 8.3 MB
+- Submission ID: runcode_1796590987.1324024_74aPEZur15
