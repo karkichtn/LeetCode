@@ -7,7 +7,7 @@ public:
         for(int i= 0; i<n; i++){
             int start = intervals[i][0];
             int end = intervals[i][1];
-            if(!ans.empty() && intervals[i][0] <= ans.back()[1]){
+            if(!ans.empty() && intervals[i][1] <= ans.back()[1]){
                 continue;
             }
 
@@ -18,10 +18,8 @@ public:
                 else{
                     break;
                 }
-                ans.push_back({start,end});
-
-
             }
+            ans.push_back({start,end});
         }
         return ans;
         
