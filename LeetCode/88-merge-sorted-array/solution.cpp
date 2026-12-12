@@ -4,7 +4,7 @@ public:
         int first = n+m-1;
         int second = n-1;
 
-        while(second >= 0 && first >=n){
+        while(second >= 0 && first >=m){
             nums1[first] = nums2[second];
             first--,second--;
         }
