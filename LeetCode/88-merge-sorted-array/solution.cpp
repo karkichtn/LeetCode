@@ -20,6 +20,7 @@ public:
         while(second>=0){
             nums1[last] = nums2[second];
             second--;
+            last--;
 
         }
     }
