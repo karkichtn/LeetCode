@@ -34,9 +34,9 @@ public:
         int cnt = 0;
         int right = mid+1;
         for(int i=low; i<=mid; i++){
-            while(right<=high && nums[low] > 2*nums[right]){
+            while(right <= high && nums[i] > 2*nums[right]){
                 right++;
-                cnt+= (right - (mid+1));
+                cnt += (right - (mid+1));
             }
         }
         return cnt;
@@ -45,7 +45,7 @@ public:
 
     int ms(vector<int>& nums, int low, int high){
         int cnt = 0;
-        if(low==high){
+        if(low == high){
             return cnt;
         }
         int mid = (low+high)/2;
