@@ -34,10 +34,10 @@ public:
         int cnt = 0;
         int right = mid+1;
         for(int i=low; i<=mid; i++){
-            while(right <= high && nums[i] > 2*nums[right]){
+            while(right <= high && nums[i] > 2LL * nums[right]){
                 right++;
-                cnt += (right - (mid+1));
             }
+            cnt += (right - (mid+1));
         }
         return cnt;
     }
