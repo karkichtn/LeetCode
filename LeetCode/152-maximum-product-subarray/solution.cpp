@@ -9,7 +9,7 @@ public:
                 prefix = 1;
             }
             prefix *= nums[i];
-            maxi = max(maxi,prefix);
+            maxi = max(maxi,max(prefix,nums[i]));
         }
         return maxi;
     }
