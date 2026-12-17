@@ -38,5 +38,5 @@ Explanation: The result cannot be 2, because [-2,-1] is not a subarray.
 
 - Language: cpp
 - Runtime: 0 ms
-- Memory: 8.1 MB
-- Submission ID: runcode_1797536706.7008586_Z1ZxJJ5n4L
+- Memory: 7.9 MB
+- Submission ID: runcode_1797537035.6515365_zArZQeX4Lz
