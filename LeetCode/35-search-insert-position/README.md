@@ -42,5 +42,5 @@ Output: 4
 
 - Language: cpp
 - Runtime: 0 ms
-- Memory: 13.7 MB
-- Submission ID: 2206088919
+- Memory: 8 MB
+- Submission ID: runcode_1798247968.5094109_MUwcTDjAUG
