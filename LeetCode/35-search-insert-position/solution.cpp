@@ -3,7 +3,7 @@ public:
     int searchInsert(vector<int>& nums, int target) {
         int n = nums.size();
         int first = 0, last = n-1;
-        int ans = 0;
+        int ans = n;
 
         while(first<=last){
             int mid = (first+last)/2;
@@ -16,7 +16,7 @@ public:
                 first = mid+1;
             }
         }
-        
+
         return ans;
     }
 };
